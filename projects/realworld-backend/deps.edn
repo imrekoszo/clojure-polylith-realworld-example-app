@@ -21,7 +21,12 @@
              org.clojure/clojure {:mvn/version "1.12.1"}}
 
  :aliases   {:test {:extra-paths []
-                    :extra-deps  {org.clojure/test.check {:mvn/version "1.1.1"}}}
+                    :extra-deps  {org.clojure/test.check {:mvn/version "1.1.1"}
+                                  polylith-kaocha/kaocha-wrapper
+                                  {:git/url "https://github.com/imrekoszo/polylith-kaocha"
+                                   :git/tag "v0.8.6"
+                                   :git/sha "7282409"
+                                   :deps/root "projects/kaocha-wrapper"}}}
 
              :uberjar {:main clojure.realworld.rest-api.main}
 

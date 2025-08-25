@@ -10,4 +10,5 @@
  :projects {"development" {:alias "dev"}
             "realworld-backend" {:alias "be"}
             "realworld-frontend" {:alias "fe"}}
- :components {"shared" {:interface "clojure.realworld.shared.interface"}}}
+ :components {"shared" {:interface "clojure.realworld.shared.interface"}}
+ :test-configs {:kaocha-test-runner {:create-test-runner [polylith-kaocha.test-runner/create]}}}
